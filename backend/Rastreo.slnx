@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Rastreo.Api/Rastreo.Api.csproj" />
+  <Project Path="Rastreo.Tests/Rastreo.Tests.csproj" />
+</Solution>

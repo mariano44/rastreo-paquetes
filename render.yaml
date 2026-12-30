@@ -1,0 +1,26 @@
+# Configuración de Render (Blueprint). Los valores con "sync: false" se escriben
+# en el panel de Render al crear el servicio y nunca se guardan aquí.
+services:
+  - type: web
+    name: rastreo-paquetes
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: oregon
+    healthCheckPath: /api/salud
+    envVars:
+      - key: PORT
+        value: "8080"
+      - key: ASPNETCORE_FORWARDEDHEADERS_ENABLED
+        value: "true"
+      - key: Jwt__Llave
+        generateValue: true
+      - key: ConnectionStrings__Rastreo
+        sync: false
+      - key: AdminInicial__Correo
+        sync: false
+      - key: AdminInicial__Contrasena
+        sync: false
+      # Envíos ficticios para mostrar el proyecto. Cambia a "false" para uso real.
+      - key: DatosDemo
+        value: "true"
