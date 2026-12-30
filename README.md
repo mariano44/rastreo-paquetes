@@ -2,6 +2,8 @@
 
 Sistema pequeño de paquetería: el personal registra envíos y actualiza su estado, y el cliente consulta su guía en una página pública.
 
+**Sitio en línea:** https://rastreo-paquetes-8vhu.onrender.com (si está dormido, la primera carga tarda cerca de un minuto)
+
 **Tecnologías:** C# con ASP.NET Core (.NET 10), PostgreSQL con Entity Framework Core, React con TypeScript.
 
 ![Panel con entregas por día y envíos atrasados](capturas/panel.png)
